@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Playfair Display", "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-girl-pink-50: #FFF0F5;
+  --color-girl-pink-100: #FFE4ED;
+  --color-girl-pink-200: #FFD1DC;
+  --color-girl-pink-300: #FFC0CB;
+  --color-girl-pink-400: #FFA4BA;
+  --color-girl-pink-500: #FF85A2;
+  
+  --color-girl-lilac-50: #F5F3FF;
+  --color-girl-lilac-100: #E9E1FF;
+  --color-girl-lilac-200: #D8CEFF;
+  --color-girl-lilac-400: #A78BFA;
+  --color-girl-lilac-500: #7C6ACF;
+  
+  --color-girl-peach-50: #FFFDF3;
+  --color-girl-peach-100: #FBECC6;
+  --color-girl-peach-200: #F7E3B2;
+}
+
+/* Custom Soft Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFD1DC;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFC0CB;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #111827;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #374151;
+}
+
+body {
+  background-color: #131F24;
+  color: #E2E8F0;
+  font-family: var(--font-sans);
+}
+
+html.dark body {
+  background-color: #0E171B;
+  color: #F1F5F9;
+}
+
+/* Duolingo-style 3D tactile buttons */
+.btn-duo-green {
+  background-color: #58CC02;
+  border-bottom: 4px solid #46A302;
+  color: white;
+  transition: all 0.1s ease;
+}
+.btn-duo-green:hover {
+  background-color: #61E002;
+}
+.btn-duo-green:active {
+  border-bottom-width: 0px;
+  transform: translateY(4px);
+}
+
+.btn-duo-blue {
+  background-color: #1CB0F6;
+  border-bottom: 4px solid #1899D6;
+  color: white;
+  transition: all 0.1s ease;
+}
+.btn-duo-blue:hover {
+  background-color: #2CD0FF;
+}
+.btn-duo-blue:active {
+  border-bottom-width: 0px;
+  transform: translateY(4px);
+}
+
+.btn-duo-yellow {
+  background-color: #FFC800;
+  border-bottom: 4px solid #E5A500;
+  color: #4B3800;
+  transition: all 0.1s ease;
+}
+.btn-duo-yellow:active {
+  border-bottom-width: 0px;
+  transform: translateY(4px);
+}
+
+.btn-duo-gray {
+  background-color: #202F36;
+  border-bottom: 4px solid #18252B;
+  color: #94A3B8;
+  transition: all 0.1s ease;
+}
+.btn-duo-gray:hover {
+  background-color: #283A43;
+}
+.btn-duo-gray:active {
+  border-bottom-width: 0px;
+  transform: translateY(4px);
+}
+
+.btn-duo-red {
+  background-color: #FF4B4B;
+  border-bottom: 4px solid #EA2B2B;
+  color: white;
+  transition: all 0.1s ease;
+}
+.btn-duo-red:active {
+  border-bottom-width: 0px;
+  transform: translateY(4px);
+}
+
+/* Aesthetic utilities */
+.pastel-glow {
+  box-shadow: 0 8px 30px rgba(255, 194, 212, 0.4);
+}
+
+.pastel-glow-lilac {
+  box-shadow: 0 8px 30px rgba(233, 213, 255, 0.4);
+}
+
+.pastel-glow-peach {
+  box-shadow: 0 8px 30px rgba(254, 215, 170, 0.4);
+}
+
+/* Glassmorphism for dynamic custom layouts */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}

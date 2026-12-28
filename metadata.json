@@ -1,0 +1,8 @@
+{
+  "name": "German Language ",
+  "description": "An intensive German language learning application designed to match textbook pace with active recall and accountability tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
